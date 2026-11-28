@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# خريطة الموقع لمحركات البحث (استبدل النطاق بنطاقك الفعلي قبل الرفع)
+Sitemap: https://kw-electrician.com/sitemap.xml

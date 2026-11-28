@@ -1,0 +1,18 @@
+{
+  "name": "البرق الذهبي - فني كهربائي الكويت 24 ساعة",
+  "short_name": "كهربائي الكويت",
+  "description": "فني كهربائي منازل في الكويت 24 ساعة - تصليح أعطال، فحص شورت، تركيب طبلون وإضاءة في جميع محافظات الكويت. اتصل الآن 60000000",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "/assets/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
